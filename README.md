@@ -2,7 +2,7 @@
 
 Interpret turns a question into a visual map: **You asked → What's needed → Methods → Final output**. The full answer also appears in the side panel, with "Dig deeper" follow-ups and sources.
 
-**Live site:** https://reenj01.github.io/interpret/
+**Live site:** https://reenj01.github.io/VisAI/
 
 ## How to use it
 
